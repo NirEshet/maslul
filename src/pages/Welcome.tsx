@@ -10,7 +10,7 @@ const FEATURES = [
   { icon: Wallet, cls: 'a-finance', title: 'כסף, ספרים, יומן ונסיעות', text: 'יעד חיסכון שנתי, ספריית קריאה, יומן אישי ולוח חוויות – הכל במקום אחד.' },
 ];
 
-export function Welcome({ onStart }: { onStart: () => void }) {
+export function Welcome({ onStart, onRestore }: { onStart: () => void; onRestore: () => void }) {
   const year = defaultPlanYear();
   return (
     <div className="welcome">
@@ -30,6 +30,9 @@ export function Welcome({ onStart }: { onStart: () => void }) {
                 <button className="btn sun lg" onClick={onStart}>בונים את {year} שלי <ArrowLeft size={18} /></button>
                 <span className="wl-note"><Lock size={14} />בלי הרשמה · הנתונים נשארים אצלך</span>
               </div>
+              <button className="btn ghost sm" style={{ marginTop: 14, color: '#dce8de', paddingInline: 0 }} onClick={onRestore}>
+                כבר יש לי תוכנית? שחזור מקובץ גיבוי
+              </button>
             </div>
             <div className="wl-art">
               <YearLandscape elapsed={38} progress={46} labels={false} />

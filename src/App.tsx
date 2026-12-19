@@ -15,7 +15,7 @@ import { Finance } from './pages/Finance';
 import { Books } from './pages/Books';
 import { Journal } from './pages/Journal';
 import { Events } from './pages/Events';
-import { Settings } from './pages/Settings';
+import { Settings, ImportDialog } from './pages/Settings';
 
 export default function App() {
   const { data, replaceAll } = useStore();
@@ -26,8 +26,19 @@ export default function App() {
 /** גרסת המוצר: דף פתיחה ← תהליך הגדרה ← המערכת */
 function FirstRun({ onDone }: { onDone: ReturnType<typeof useStore>['replaceAll'] }) {
   const [stage, setStage] = useState<'welcome' | 'setup'>('welcome');
+  const [restoring, setRestoring] = useState(false);
   const { toast } = useFeedback();
-  if (stage === 'welcome') return <Welcome onStart={() => setStage('setup')} />;
+  if (stage === 'welcome') return (
+    <>
+      <Welcome onStart={() => setStage('setup')} onRestore={() => setRestoring(true)} />
+      {restoring && (
+        <ImportDialog
+          onClose={() => setRestoring(false)}
+          onImport={(d) => { onDone({ ...d, profile: { ...d.profile, onboarded: true } }); navigate({ page: 'dashboard' }); toast('התוכנית שוחזרה מהגיבוי'); }}
+        />
+      )}
+    </>
+  );
   return (
     <Onboarding
       onBack={() => setStage('welcome')}

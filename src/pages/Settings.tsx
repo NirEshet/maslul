@@ -175,7 +175,7 @@ function ExportBox({ text }: { text: string }) {
   );
 }
 
-function ImportDialog({ onClose, onImport }: { onClose: () => void; onImport: (d: AppData) => void }) {
+export function ImportDialog({ onClose, onImport }: { onClose: () => void; onImport: (d: AppData) => void }) {
   const [text, setText] = useState('');
   const [errors, setErrors] = useState<string[]>([]);
   const [parsed, setParsed] = useState<AppData | null>(null);
