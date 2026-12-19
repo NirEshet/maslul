@@ -1,0 +1,94 @@
+/* Design System – Tokens
+   "מסלול": פשתן חם, ירוק יער עמוק, ירוק מרווה ונגיעת שמש. רגוע, איכותי ומזמין. */
+:root {
+  color-scheme: light;
+  --bg: #f5f1e8;
+  --bg-soft: #ede7da;
+  --card: #fffdf8;
+  --card-2: #faf6ee;
+  --ink: #1f2b24;
+  --muted: #5f6b63;
+  --faint: #959d96;
+  --line: #e6dfd0;
+  --line-strong: #d6cdb9;
+
+  --brand: #2c5441;        /* ירוק יער – כפתורים ראשיים, הירו */
+  --brand-ink: #24473a;
+  --brand-2: #3d6e57;
+  --on-brand: #fbf8f0;
+  --sage: #6f9b80;         /* הדגשה, פסי התקדמות */
+  --sage-ink: #3f6b53;
+  --sage-soft: #e1ebe2;
+  --sage-softer: #eef4ec;
+  --on-sage: #ffffff;
+  --sun: #eeb35a;          /* נקודת חום – שמש, רצפים, דגשים */
+  --sun-soft: #fbecd2;
+
+  /* צבעי תחומי חיים */
+  --a-career: #4f8a6c;   --a-career-soft: #e2eee5;
+  --a-business: #c0714c; --a-business-soft: #f6e5da;
+  --a-finance: #b58a2e;  --a-finance-soft: #f4ead2;
+  --a-personal: #5f85ad; --a-personal-soft: #e2eaf3;
+
+  /* סטטוסים – רגועים */
+  --st-todo-bg: #efeadf;   --st-todo: #5e655f;
+  --st-prog-bg: #e3ebf3;   --st-prog: #44607a;
+  --st-done-bg: #e1ede3;   --st-done: #3f6a4d;
+  --st-hold-bg: #f6ecd8;   --st-hold: #8a6a2c;
+  --st-warn-bg: #f7e4df;   --st-warn: #9a4b3f;
+
+  --radius: 18px;
+  --radius-sm: 12px;
+  --shadow: 0 1px 2px rgba(45, 40, 25, 0.04), 0 4px 14px rgba(45, 40, 25, 0.04);
+  --shadow-hover: 0 2px 4px rgba(45, 40, 25, 0.05), 0 12px 28px rgba(45, 40, 25, 0.08);
+  --shadow-pop: 0 18px 48px rgba(30, 35, 25, 0.18);
+
+  --font: 'Heebo Variable', 'Heebo', 'Segoe UI', Arial, sans-serif;
+  --font-display: 'Rubik Variable', 'Rubik', 'Heebo Variable', 'Segoe UI', sans-serif;
+  --sidebar-w: 264px;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme='light']) {
+    color-scheme: dark;
+    --bg: #151a17; --bg-soft: #1d2420; --card: #1f2622; --card-2: #232b26;
+    --ink: #ecebe4; --muted: #a8b0aa; --faint: #78807a; --line: #2f3832; --line-strong: #3e4841;
+    --brand: #8fbf9f; --brand-ink: #a9d2b6; --brand-2: #79ab8a; --on-brand: #10201a;
+    --sage: #86b496; --sage-ink: #a9cfb4; --sage-soft: #26352b; --sage-softer: #212c25; --on-sage: #10201a;
+    --sun: #f0b65f; --sun-soft: #3a2f1c;
+    --a-career: #7fb89a; --a-career-soft: #24342b;
+    --a-business: #e0957a; --a-business-soft: #3a2a22;
+    --a-finance: #d8b25e; --a-finance-soft: #362f1d;
+    --a-personal: #8fb0d4; --a-personal-soft: #232f3c;
+    --st-todo-bg: #2a302c; --st-todo: #c4c9c4;
+    --st-prog-bg: #23303c; --st-prog: #a7c0d6;
+    --st-done-bg: #24352a; --st-done: #a7cfb2;
+    --st-hold-bg: #3a311e; --st-hold: #e0c48d;
+    --st-warn-bg: #3d2622; --st-warn: #eba79d;
+    --shadow: none; --shadow-hover: 0 8px 24px rgba(0,0,0,.35); --shadow-pop: 0 18px 48px rgba(0, 0, 0, 0.5);
+  }
+}
+:root[data-theme='dark'] {
+  color-scheme: dark;
+  --bg: #151a17; --bg-soft: #1d2420; --card: #1f2622; --card-2: #232b26;
+  --ink: #ecebe4; --muted: #a8b0aa; --faint: #78807a; --line: #2f3832; --line-strong: #3e4841;
+  --brand: #8fbf9f; --brand-ink: #a9d2b6; --brand-2: #79ab8a; --on-brand: #10201a;
+  --sage: #86b496; --sage-ink: #a9cfb4; --sage-soft: #26352b; --sage-softer: #212c25; --on-sage: #10201a;
+  --sun: #f0b65f; --sun-soft: #3a2f1c;
+  --a-career: #7fb89a; --a-career-soft: #24342b;
+  --a-business: #e0957a; --a-business-soft: #3a2a22;
+  --a-finance: #d8b25e; --a-finance-soft: #362f1d;
+  --a-personal: #8fb0d4; --a-personal-soft: #232f3c;
+  --st-todo-bg: #2a302c; --st-todo: #c4c9c4;
+  --st-prog-bg: #23303c; --st-prog: #a7c0d6;
+  --st-done-bg: #24352a; --st-done: #a7cfb2;
+  --st-hold-bg: #3a311e; --st-hold: #e0c48d;
+  --st-warn-bg: #3d2622; --st-warn: #eba79d;
+  --shadow: none; --shadow-hover: 0 8px 24px rgba(0,0,0,.35); --shadow-pop: 0 18px 48px rgba(0, 0, 0, 0.5);
+}
+
+/* תחומי חיים – מגדירים --ac / --ac-soft לשימוש ברכיבים */
+.a-career { --ac: var(--a-career); --ac-soft: var(--a-career-soft); }
+.a-business { --ac: var(--a-business); --ac-soft: var(--a-business-soft); }
+.a-finance { --ac: var(--a-finance); --ac-soft: var(--a-finance-soft); }
+.a-personal { --ac: var(--a-personal); --ac-soft: var(--a-personal-soft); }

@@ -1,0 +1,37 @@
+{
+  "name": "maslul",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "dev:demo": "VITE_EDITION=demo vite",
+    "build": "tsc -b && vite build",
+    "build:single": "tsc -b && vite build --mode single",
+    "preview": "vite preview",
+    "test": "vitest run",
+    "lint": "oxlint"
+  },
+  "dependencies": {
+    "@fontsource-variable/heebo": "^5.3.1",
+    "@fontsource-variable/rubik": "^5.3.1",
+    "date-fns": "^4.4.0",
+    "lucide-react": "^1.93.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.1",
+    "oxlint": "^1.97.0",
+    "typescript": "~7.0.2",
+    "vite": "^8.4.3",
+    "vite-plugin-singlefile": "^2.3.4",
+    "vitest": "^5.1.2"
+  },
+  "description": "מסלול – מתכנן שנתי אישי בעברית: יעדים, 12 חודשים, הרגלים, כספים, קריאה, יומן ונסיעות. רץ בדפדפן בלבד.",
+  "license": "MIT"
+}
